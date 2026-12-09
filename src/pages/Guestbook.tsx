@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 function Guestbook() {
   const [waves, setWaves] = useState(0);
-  const [visitorName, setVisitorName] = useState('Stephen Kyle');
+  const [visitorName, setVisitorName] = useState('');
 
   return (
     <div className="page-width inner-page">
@@ -26,7 +26,7 @@ function Guestbook() {
         <div>
           <p className="eyebrow" style={{ marginTop: 0 }}>LIVE GREETING</p>
           <h2 style={{ margin: '0.35rem 0 0' }}>
-            Hi, {visitorName.trim() || 'Stephen Kyle'}! Thanks for visiting 👋
+            Hi, {visitorName.trim() || 'Guest'}! Thanks for visiting 👋
           </h2>
         </div>
 
